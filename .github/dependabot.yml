@@ -57,6 +57,8 @@ updates:
           - 'patch'
           - 'minor'
     ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
       - dependency-name: '*angular*'
