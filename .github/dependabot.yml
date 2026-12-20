@@ -18,72 +18,18 @@ updates:
       - dependency-type: 'all'
     open-pull-requests-limit: 5
     groups:
-      angular-version-updates:
+      safe-version-updates:
         applies-to: version-updates
-        patterns:
-          - '*angular*'
         update-types:
           - 'patch'
           - 'minor'
-      angular-security-updates:
+      safe-security-updates:
         applies-to: security-updates
-        patterns:
-          - '*angular*'
-        update-types:
-          - 'patch'
-          - 'minor'
-      production-version-updates:
-        applies-to: version-updates
-        dependency-type: production
-        update-types:
-          - 'patch'
-          - 'minor'
-      production-security-updates:
-        applies-to: security-updates
-        dependency-type: production
-        update-types:
-          - 'patch'
-          - 'minor'
-      development-version-updates:
-        applies-to: version-updates
-        dependency-type: development
-        update-types:
-          - 'patch'
-          - 'minor'
-      development-security-updates:
-        applies-to: security-updates
-        dependency-type: development
         update-types:
           - 'patch'
           - 'minor'
     ignore:
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
-      - dependency-name: '@types/node'
-        update-types: ['version-update:semver-major']
-      - dependency-name: '*angular*'
-        update-types: ['version-update:semver-major']
-      - dependency-name: '*eslint*'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'husky'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'jsdom'
-        update-types: ['version-update:semver-major']
-      - dependency-name: '*lint-staged'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'ng-packagr'
-        update-types: ['version-update:semver-major']
-      - dependency-name: '*playwright*'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'prettier'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'rxjs'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'sort-package-json'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'tslib'
-        update-types: ['version-update:semver-major']
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major', 'version-update:semver-minor']
-      - dependency-name: '*vitest*'
-        update-types: ['version-update:semver-major']
